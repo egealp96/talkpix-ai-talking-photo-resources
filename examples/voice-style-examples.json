@@ -1,0 +1,50 @@
+[
+  {
+    "project_name": "Product Introduction",
+    "image_type": "front-facing portrait",
+    "voice_profile": {
+      "tone": "friendly",
+      "pace": "medium",
+      "energy": "confident",
+      "language": "English"
+    },
+    "script": "Meet the easiest way to turn a photo into a talking video.",
+    "target_platform": "Instagram Reels"
+  },
+  {
+    "project_name": "Historical Narration",
+    "image_type": "museum portrait oil painting",
+    "voice_profile": {
+      "tone": "authoritative",
+      "pace": "slow",
+      "energy": "calm",
+      "language": "English"
+    },
+    "script": "Curiosity is the foundation of all human discovery and progress.",
+    "target_platform": "YouTube Shorts"
+  },
+  {
+    "project_name": "Social Media Tech Hook",
+    "image_type": "modern professional headshot",
+    "voice_profile": {
+      "tone": "enthusiastic",
+      "pace": "fast",
+      "energy": "high",
+      "language": "English"
+    },
+    "script": "Stop spending hours editing videos. Here is how AI transforms static photos into talking presenters instantly.",
+    "target_platform": "TikTok"
+  },
+  {
+    "project_name": "E-Commerce UGC Ad",
+    "image_type": "casual lifestyle portrait",
+    "voice_profile": {
+      "tone": "conversational",
+      "pace": "medium",
+      "energy": "warm",
+      "language": "English"
+    },
+    "script": "I was skeptical at first, but this bottle really keeps water cold all day long.",
+    "target_platform": "Facebook Ads"
+  }
+]

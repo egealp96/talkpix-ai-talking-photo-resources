@@ -1,0 +1,26 @@
+{
+  "project_name": "E-Commerce Product Presenter Video",
+  "image_recommendations": {
+    "orientation": "front-facing portrait",
+    "resolution": "1080x1080 pixels minimum",
+    "lighting": "bright and even soft lighting",
+    "expression": "natural smiling expression",
+    "background": "clean or neutral studio backdrop"
+  },
+  "voice_settings": {
+    "voice_id": "en_us_female_friendly_01",
+    "tone": "warm and persuasive",
+    "pace": "medium (140 words per minute)",
+    "pitch": "natural",
+    "language": "English (US)"
+  },
+  "script": "Welcome! Discover our new eco-friendly water bottle designed to keep your drinks ice-cold for 24 hours. Click below to grab yours today with free shipping!",
+  "target_duration": "15 seconds",
+  "target_platform": "Instagram Reels & TikTok",
+  "output_recommendations": {
+    "aspect_ratio": "9:16 vertical",
+    "resolution": "720p or 1080p MP4",
+    "fps": 30,
+    "audio_bitrate": "192 kbps"
+  }
+}
