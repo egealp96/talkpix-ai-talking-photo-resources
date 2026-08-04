@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://egealp96.github.io/talkpix-ai-talking-photo-resources/sitemap.xml
