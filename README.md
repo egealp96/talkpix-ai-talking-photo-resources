@@ -7,8 +7,11 @@ TalkPix AI is an online AI video creation platform that transforms static portra
 ### 🚀 Quick Access Links
 
 - **[Create an AI Talking Photo Video](https://www.talkpix.ai/create):** Generate lip-synced talking avatar videos from any portrait photo.
-- **[Create an AI Singing Photo](https://www.talkpix.ai/create/singing-cartoon):** Animate photos, artwork, and cartoons to sing along with musical tracks.
-- **[Visit Official TalkPix AI Website](https://www.talkpix.ai):** Discover tools, pricing, and showcase examples.
+- [Record or upload your own audio](https://www.talkpix.ai/photo-lip-sync?utm_source=github&utm_medium=referral&utm_campaign=owned_talking_photo_resources&utm_content=readme_voice) to make a portrait speak.
+- [Make a photo sing](https://www.talkpix.ai/singing-photo) using a song you have permission to use.
+- [View current web credit packs](https://www.talkpix.ai/pricing) or [compare real purchase costs](https://www.talkpix.ai/research/talking-photo-price-index#video-workloads).
+
+Web packs start at **$5 USD for 50 credits**, paid once. A finished 15-second Talking Photo at 720p uses 15 credits, worth $1.50 at the Mini rate. From an empty wallet, the upfront purchase for that clip starts at $5. The studio displays the credit estimate before generation.
 
 ---
 
@@ -58,7 +61,7 @@ With TalkPix AI, creators can produce a wide variety of video formats:
 
 | Feature / Benefit | Traditional Video Production | TalkPix AI Talking Photo Generator |
 | :--- | :--- | :--- |
-| **Creation Time** | Hours or days | 60 seconds |
+| **Creation Time** | Hours or days | Varies by clip length and settings |
 | **Required Equipment** | Cameras, lighting, microphones | Browser & image file |
 | **On-Camera Actor Needed** | Yes | No (use portrait photos or AI avatars) |
 | **Voiceover Options** | Hire voice actors | Natural TTS or custom audio upload |
@@ -73,8 +76,8 @@ To get started with video generation:
 
 1. Open the [Talking Photo Creator](https://www.talkpix.ai/create).
 2. Upload a clear, front-facing portrait photo.
-3. Type your script to **use text-to-speech voices** or **upload custom audio** files.
-4. Select a voice profile and click generate.
+3. Type a script and choose an AI voice, upload audio, or record your own voice in the browser.
+4. Choose a resolution and check the credit estimate before generating.
 
 For a detailed step-by-step walkthrough, refer to our [Getting Started Guide](docs/getting-started.md) and [Talking Photo Guide](docs/talking-photo-guide.md).
 
@@ -97,7 +100,7 @@ Below are 10 original script examples across popular categories that you can use
 > "Did you know that honey never spoils? Archaeologists have found 3,000-year-old pots of honey in ancient Egyptian tombs that are still perfectly edible. Its low moisture and natural acidity keep bacteria completely away!"
 
 ### 5. Social Media Hook
-> "Stop scrolling! If you're still spending three hours editing short-form videos every single day, you're doing it the hard way. Here is one simple AI tool that converts static photos into talking presenter videos in 60 seconds."
+> "Stop scrolling! If you're still spending three hours editing short-form videos every single day, you're doing it the hard way. Try making a talking presenter video from a single photo and a short script."
 
 ### 6. Customer Testimonial
 > "I was honestly skeptical before trying this service. But within ten minutes of uploading my headshot, I had three professional video ads ready for my store. My conversion rate increased noticeably in the first week!"
@@ -242,7 +245,7 @@ Explore the full suite of specialized tools and generators available on TalkPix 
 
 - **[TalkPix Homepage](https://www.talkpix.ai):** Discover features, examples, and pricing.
 - **[Talking Photo Creator](https://www.talkpix.ai/create):** Turn portrait photos into realistic talking videos.
-- **[AI Singing Photo Creator](https://www.talkpix.ai/create/singing-cartoon):** Make cartoons, illustrations, and photos sing.
+- [AI Singing Photo guide](https://www.talkpix.ai/singing-photo) for portraits, pets, and characters.
 - **[UGC Avatar Video Generator](https://www.talkpix.ai/ugc-avatar-video):** Create realistic spokesperson avatar videos for marketing.
 - **[E-commerce Video Ad Generator](https://www.talkpix.ai/ecommerce-video-ad-generator):** Generate high-converting product ad videos.
 - **[Shopify Video Ad Generator](https://www.talkpix.ai/shopify-video-ad-generator):** Create tailored video ads for Shopify product pages.
