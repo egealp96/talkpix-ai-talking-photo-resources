@@ -15,8 +15,20 @@ Web packs start at **$5 USD for 50 credits**, paid once. A finished 15-second Ta
 
 ---
 
+## Research and source data
+
+| Research | What you can verify | Source files |
+| --- | --- | --- |
+| [AI UGC Ad Cost Benchmark](https://www.talkpix.ai/research/ai-ugc-ad-cost-benchmark) | Six published 720p TalkPix product videos. The study records finished seconds and separates render credits from the product scene. The Mini-rate credit value is $0.70 to $2.10 per example, with a $5 USD upfront pack purchase. | [Downloadable chart and example links](https://egealp96.github.io/talkpix-ai-talking-photo-resources/#product-ad-costs) · [CSV](https://www.talkpix.ai/research/ai-ugc-ad-cost-benchmark/data.csv) |
+| [Talking Photo Price Index](https://www.talkpix.ai/research/talking-photo-price-index) | Talking-photo rates from published provider plans and worked examples for the upfront cost of 1 to 30 TalkPix videos. The original study gives the pricing check date and assumptions. | [Worked purchase examples](https://www.talkpix.ai/research/talking-photo-price-index#video-workloads) |
+
+When referencing a figure, link to its original study so readers can check the examples, assumptions and prices.
+
+---
+
 ## Table of Contents
 
+- [Research and source data](#research-and-source-data)
 - [What Is TalkPix AI?](#what-is-talkpix-ai)
 - [What You Can Create](#what-you-can-create)
 - [Feature Comparison Matrix](#feature-comparison-matrix)
