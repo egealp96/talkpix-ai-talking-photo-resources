@@ -1,6 +1,6 @@
 # Singing Photo Examples & Audio Prompts
 
-This guide outlines audio selection techniques, prompt concepts, and character ideas for creating singing photo animations with [TalkPix AI Singing Photo Creator](https://www.talkpix.ai/create/singing-cartoon).
+This guide outlines audio selection techniques, prompt concepts, and character ideas for creating singing photo animations with [TalkPix AI Singing Photo Creator](https://www.talkpix.ai/create/singing-photo).
 
 ---
 
@@ -39,6 +39,6 @@ To maximize singing lip-sync quality:
 
 ## Quick Links
 
-- [Create AI Singing Photos](https://www.talkpix.ai/create/singing-cartoon)
+- [Create AI Singing Photos](https://www.talkpix.ai/create/singing-photo)
 - [Main Talking Photo Tool](https://www.talkpix.ai/create)
 - [Singing Photo Documentation Guide](../docs/singing-photo-guide.md)

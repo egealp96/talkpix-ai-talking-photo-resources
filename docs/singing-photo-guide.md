@@ -8,14 +8,14 @@ This guide explains how to transform static portraits, illustrations, or cartoon
 
 Unlike speech-based talking photos, singing photo animation requires synchronizing facial movements to dynamic pitch variations, elongated vowel sounds, and rhythmic musical tempos.
 
-Try the specialized [AI Singing Photo Creator](https://www.talkpix.ai/create/singing-cartoon) to turn portraits and cartoons into singing characters.
+Try the specialized [AI Singing Photo Creator](https://www.talkpix.ai/create/singing-photo) to turn portraits and cartoons into singing characters.
 
 ---
 
 ## Recommended Workflow for Singing Photos
 
 ```
-[1. Select Stylized or Portrait Photo] ──> [2. Prepare Vocal Audio Track] ──> [3. Upload to Singing Cartoon Generator] ──> [4. Export Video]
+[1. Select Stylized or Portrait Photo] ──> [2. Prepare Vocal Audio Track] ──> [3. Open Singing Photo and Add Audio] ──> [4. Export Video]
 ```
 
 ### 1. Image Selection for Singing Animations

@@ -18,9 +18,10 @@ Welcome to the beginner's guide for creating AI talking photo videos with [TalkP
 
 Creating a talking photo video with TalkPix AI involves four simple steps:
 
-```
-[1. Upload Portrait Photo] ──> [2. Write Script or Upload Audio] ──> [3. Select AI Voice] ──> [4. Generate & Download Video]
-```
+1. Upload a portrait.
+2. Type a script and choose an AI voice, or use your own audio.
+3. Review the credit estimate.
+4. Generate and download the MP4.
 
 ### Step 1: Upload a Portrait Photo
 Select a clear, front-facing portrait photo. For best results:
@@ -28,18 +29,16 @@ Select a clear, front-facing portrait photo. For best results:
 - Neutral or naturally smiling expressions work best.
 - High-resolution images (at least 512x512 pixels) produce sharper video output.
 
-### Step 2: Input Content (Text or Audio)
-You have two options for providing speech:
-1. **Text-to-Speech (TTS):** Type your script directly into the editor. Keep scripts concise for short-form social media content (typically 15 to 45 seconds).
-2. **Custom Audio Upload:** Upload a pre-recorded voiceover file (MP3, WAV, or M4A). Ensure the audio is recorded in a quiet environment without background music.
+### Step 2: Add Speech
+- **Use an AI voice.** Type a script and select a voice that fits your video. Keep short-form scripts concise.
+- **Use your own voice.** [Record in your browser or upload a voiceover](https://www.talkpix.ai/photo-lip-sync). Record in a quiet environment for cleaner lip sync.
 
-### Step 3: Choose Voice and Style Settings
-- Browse the available AI voice library to find a voice matching your intended tone (e.g., friendly, professional, energetic, or calm).
-- Match the voice speed and emotion to your target platform, such as TikTok, Instagram Reels, or YouTube Shorts.
+### Step 3: Check the Credit Estimate
+Choose 720p or 1080p and check the estimate before generating. [One-time web packs](https://www.talkpix.ai/pricing) start at $5 USD for 50 credits.
 
 ### Step 4: Generate and Export
 Click generate to synthesize the lip-sync animation. Once processing completes:
-- Preview the generated video.
+- Play the finished video to check the audio and lip sync.
 - Download the MP4 file for use in your video editing software or social media posts.
 
 ---
